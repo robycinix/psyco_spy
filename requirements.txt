@@ -1,0 +1,9 @@
+playwright
+pandas
+pydantic
+networkx
+pyvis
+streamlit
+# Note: sqlcipher3 or compatible library required for encryption. 
+# On Windows this often requires complex setup. 
+# Code will assume generic sqlite3 interface compatible with sqlcipher.
